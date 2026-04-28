@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ideas Para Celebrar - Pastelería, piñatas, decoraciones y canapés para
+        celebraciones en Santiago, Chile">
+    <title>Ideas Para Celebrar</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #fff5f0, #fdf6f0);
+            color: #555;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #f4c4c4, #f8a4a4);
+            color: white;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+
+        .subtitulo {
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 18px;
+            padding: 22px;
+            margin: 22px 0;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 {
+            color: #d4a5a5;
+        }
+
+        .catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .item {
+            background: #fff9f5;
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 14px;
+        }
+
+        .item h3 {
+            color: #c9a4a4;
+        }
+
+        .precio {
+            font-size: 18px;
+            font-weight: bold;
+            color: #b8c4b8;
+        }
+
+        .boton {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 11px 16px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 8px;
+            animation: intermitente 1s infinite;
+        }
+
+        @keyframes intermitente {
+            0% {
+                background: #25D366;
+            }
+
+            25% {
+                background: #20b958;
+            }
+
+            50% {
+                background: #1eb850;
+            }
+
+            75% {
+                background: #20b958;
+            }
+
+            100% {
+                background: #25D366;
+            }
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #25D366;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .redes {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .boton-red {
+            text-decoration: none;
+            padding: 12px 18px;
+            border-radius: 25px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .tiktok {
+            background: black;
+        }
+
+        .instagram {
+            background: #E1306C;
+        }
+
+        .whatsapp {
+            background: #25D366;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #f4c4c4, #f8a4a4);
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Ideas Para Celebrar</h1>
+        <p class="subtitulo">Pastelería, canapés, piñatas y decoraciones para tus celebraciones</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Sobre nosotros</h2>
+            <p>
+                En <strong>Ideas Para Celebrar</strong> realizamos encargos personalizados para cumpleaños,
+                reuniones, baby shower, celebraciones familiares y eventos especiales.
+            </p>
+            <p><em>Nuestros servicios están disponibles solo en la Región Metropolitana de Santiago, Chile.</em></p>
+        </div>
+
+        <div class="card">
+            <h2>Catálogo de productos</h2>
+
+            <div class="catalogo">
+
+                <div class="item">
+                    <img src="torta.jpeg" alt="Torta personalizada">
+                    <h3>🎂 Tortas personalizadas</h3>
+                    <p>Tortas para cumpleaños, aniversarios y celebraciones especiales.</p>
+                    <p class="precio">A cotizar</p>
+                    <a class="boton" href="https://wa.me/56936579785?text=Hola%20buenas,%20quiero%20cotizar%20servicios"
+                        target="_blank">Cotizar</a>
+                </div>
+
+                <div class="item">
+                    <img src="evento.jpeg" alt="Decoración de eventos">
+                    <h3>🎈 Decoraciones</h3>
+                    <p>Decoraciones para cumpleaños, baby shower y eventos familiares.</p>
+                    <p class="precio">A cotizar</p>
+                    <a class="boton" href="https://wa.me/56936579785?text=Hola%20buenas,%20quiero%20cotizar%20servicios"
+                        target="_blank">Cotizar</a>
+                </div>
+
+                <div class="item">
+                    <img src="canapes.jpeg" alt="Canapés">
+                    <h3>🍽️ Canapés</h3>
+                    <p>Opciones saladas para reuniones, cumpleaños y eventos.</p>
+                    <p class="precio">A cotizar</p>
+                    <a class="boton" href="https://wa.me/56936579785?text=Hola%20buenas,%20quiero%20cotizar%20servicios"
+                        target="_blank">Cotizar</a>
+                </div>
+
+                <div class="item">
+                    <img src="pasteleria.jpeg" alt="Pastelería">
+                    <h3>🍰 Pastelería</h3>
+                    <p>Productos dulces preparados por encargo para compartir.</p>
+                    <p class="precio">A cotizar</p>
+                    <a class="boton" href="https://wa.me/56936579785?text=Hola%20buenas,%20quiero%20cotizar%20servicios"
+                        target="_blank">Cotizar</a>
+                </div>
+
+                <div class="item">
+                    <img src="piñata.jpeg" alt="Piñata colorida">
+                    <h3>🎉 Piñatas</h3>
+                    <p>Piñatas personalizadas para cumpleaños y celebraciones. Diseños según el tema que necesites.</p>
+                    <a class="boton" href="https://wa.me/56936579785?text=Hola,%20quiero%20cotizar%20una%20pi%C3%B1ata"
+                        target="_blank">Cotizar Piñata</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Solicita tu cotización</h2>
+
+            <form id="cotizacion-form">
+                Nombre:
+                <input type="text" placeholder="Tu nombre">
+
+                Teléfono:
+                <input type="tel" placeholder="Tu número">
+
+                Producto:
+                <select>
+                    <option>Torta</option>
+                    <option>Decoración</option>
+                    <option>Canap�s</option>
+                    <option>Pastelería</option>
+                    <option>Pi�ata</option>
+                </select>
+
+                Fecha del evento:
+                <input type="date">
+
+                Detalles del pedido:
+                <textarea placeholder="Describe lo que necesitas"></textarea>
+
+                <button type="submit">Solicitar cotización</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Contáctanos</h2>
+
+            <div class="redes">
+                <a class="boton-red whatsapp" href="https://wa.me/56936579785" target="_blank">WhatsApp</a>
+                <a class="boton-red" href="mailto:eventosmonasterio05@gmail.com" style="background: #ea4335;">Email</a>
+                <a class="boton-red tiktok" href="https://www.tiktok.com/@eventos.monasteri?_r=1&_t=ZS-95qtlkP0C7Y"
+                    target="_blank">TikTok</a>
+                <a class="boton-red instagram"
+                    href="https://www.instagram.com/ideasparacelebrar?igsh=MTNndnF2aG5jdGJpdQ=="
+                    target="_blank">Instagram</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        Ideas Para Celebrar — Celebraciones hechas con cariño | +56 9 3657 9785
+    </footer>
+
+    <script>
+        document.getElementById('cotizacion-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const nombre = this.querySelector('input[placeholder="Tu nombre"]').value;
+            const telefono = this.querySelector('input[placeholder="Tu número"]').value;
+            const producto = this.querySelector('select').value;
+            const fecha = this.querySelector('input[type="date"]').value;
+            const detalles = this.querySelector('textarea').value;
+            const message = `Hola, solicitud de cotización: Nombre: ${nombre}, Teléfono: ${telefono}, Producto: ${producto}, Fecha: ${fecha}, Detalles: ${detalles}`;
+            const url = `https://wa.me/56936579785?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        });
+    </script>
+
+</body>
+
+</html>
